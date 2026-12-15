@@ -34,7 +34,7 @@ li {
     ============================================================*/
 #navbar {
     display: grid;
-    grid-template-columns: 150px repeat(5, auto);
+    grid-template-columns: 150px repeat(5, 1fr);
     grid-row: 1;
     position: relative;
     
