@@ -38,8 +38,6 @@ li {
     grid-row: 1;
     position: relative;
     z-index: 10;
-    align-items: center;
-    align-content: center;
     background: white;
     padding-bottom: 2rem;
     text-align: center;
