@@ -39,7 +39,7 @@ li {
     position: relative;
     z-index: 10;
     background: white;
-    padding-top: 2rem;
+    padding-top: 0rem;
     padding-bottom: 2rem;
     text-align: bottom;
 }
