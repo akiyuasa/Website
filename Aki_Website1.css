@@ -1,0 +1,317 @@
+
+/*  ===========================================================
+    Basic Layout 
+    ============================================================*/
+
+/* body for all pages */
+.b-home, .b-make, .b-write, .b-football {
+    font-family: 'Courier New', Courier, monospace;
+    padding: 2rem;
+    display: grid;
+    grid-template-rows: 100px 600px auto;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+/* Links*/
+.link { 
+    color: olive;
+    text-decoration: none;
+}
+
+.link:hover {
+    font-weight: bold;
+}
+
+li {
+    list-style-type: ">> ";
+    color: olive;
+    
+}
+
+/*  ===========================================================
+    Navigation Bar 
+    ============================================================*/
+#navbar {
+    display: grid;
+    grid-template-columns: 150px repeat(5, auto);
+    grid-row: 1;
+    position: relative;
+    z-index: 10;
+    align-items: center;
+    align-content: center;
+    background: white;
+    padding-bottom: 2rem;
+}
+
+/* Navigation bar linkage*/
+#navbar a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* applies only to the navbar button which the page is cuyrrently on */
+.local {
+    font-weight: bold;
+    transform: translate(0, -5px) scale(1.2);
+}
+
+.navbar-buttons:hover, .logo:hover {
+    transform: translate(0, -5px) scale(1.2);
+    transform-origin: center;
+    transition: transform 0.3s ease;
+}
+
+.logo {
+    width: 75px;
+    height: 75px;
+    overflow: hidden;
+    border-radius: 100%;
+    border-color: black;
+    border-style: double;
+    border-width: 5px;
+}
+
+.logo img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transform: scale(1.1);
+}
+
+/*  ===========================================================
+    Background Imgae and welcome text box
+    ============================================================*/
+
+/* what you see when you open page */
+.welcome-bar {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 600px;
+    grid-row: 2;
+    overflow: hidden;
+    align-items: center;
+}
+
+/* Animating the background image so it slides in from the bottom*/
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.welcome-background {
+    grid-column: 1/3;
+    grid-row: 1;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    animation: slideIn 1s ease-out 0.3s both;
+}
+
+
+/* placed on the right side of the welcome bar */
+.welcome-textbox {
+    grid-column: 2/3;
+    grid-row: 1;
+    z-index: 1;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 2%;
+    margin-right: 10%;
+    margin-left: 40%;
+    width: auto;
+    height: 40%
+}
+
+/* welcome textbox heading to be centered. applies to the Home, football, and Write pages*/
+.welcome-textbox-heading {
+    text-align: center;
+}
+
+/*  ===========================================================
+        Gallery 
+    ===========================================================*/
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin: 0;
+}
+
+.gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.3);
+    position: relative;
+    z-index: 2;
+}
+
+
+/*  ===========================================================
+    HomePage: 
+    ==========================================================*/
+
+/* placed over background image on home page */
+.portrait-image {
+    grid-column: 1/2;
+    grid-row: 1;
+    z-index: 1;
+    justify-self: center;
+    width: 50%;
+    height: auto;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 20px;
+}
+
+/*  ===========================================================
+        Create Page 
+    ==========================================================*/
+
+.media-links {
+    color: black;
+}
+
+.gallery-create {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin: 0;
+}
+
+.gallery-create img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.gallery-create img:hover {
+    transform: scale(1.3);
+    position: relative;
+    z-index: 2;
+}
+
+
+/*  ===========================================================
+        Football Page 
+    ==========================================================*/
+
+
+.essay { 
+    margin: 0;
+}
+
+.coaching-connect {
+    background: lightgrey;
+    max-height: 600px;
+    max-width: 900px;
+    justify-self: center;
+    padding: 2rem;
+    border-radius: .8rem;
+    margin-bottom: 3rem;
+}
+
+#contactme-heading {
+    text-align: center;
+}
+
+form { 
+    display: grid;
+    gap: 2rem;
+}
+
+.contact-info {
+    text-align: center;
+    justify-self: center;
+}
+
+.submit-textbox {
+    justify-self: center;
+    width: 100%;
+    max-width: 900px;
+}
+
+.submit-textbox textarea {
+    width: 100%;
+    box-sizing:border-box;
+}
+
+.football-submit {
+    justify-self: end;
+}
+
+input[type="submit"].football-submit{
+    background-color: white;
+}
+
+/* ============================================================
+    Write Page 
+==========================================================*/
+
+.article-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 1rem;
+    margin: 0;
+}
+
+/*  ===========================================================
+        ConnectPage 
+    ==========================================================*/
+
+/* Different body layout than other pages */
+.b-connect {
+    font-family: 'Courier New', Courier, monospace;
+    padding: 2rem;
+}
+
+.get-connected {
+    padding-top: 2rem;
+}
+
+.socials {
+    max-height: 300px;
+}
+
+.connect {
+    justify-self: left;
+    margin-top: 1rem;
+}
+
+.send-me-a-message {
+    font-size: 18pt;
+    padding-bottom: 1rem;
+}
+
+input[type="submit"] {
+    background-color: lightgrey;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    border-radius: .2rem;
+    border: none;
+    max-width: 150px;
+    justify-self: center;
+}
+
+input[type="submit"]:hover {
+    background-color: black;
+    color: white;
+}
+
+/* make it indent when you click on it */
+input[type="submit"]:active {
+    transform: scale(0.98);
+}
